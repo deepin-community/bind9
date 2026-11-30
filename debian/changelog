@@ -1,34 +1,22 @@
-bind9 (1:9.20.29-1~deb13u1deepin3) unstable; urgency=medium
-
-  * fix(cve): CVE-2026-97313 (high) - Tighten the conditions of the
-    'recursionok' flag reset   Upstream: https://github.com/isc-
-    projects/bind9/commit/3e4fe14392efba7bddd221d7dbea66ab57e28a35
-  * fix(cve): CVE-2026-94300 (high) - Serialize access to the shared
-    GSS-TSIG security context   Upstream: https://github.com/isc-
-    projects/bind9/commit/fe9cc14af0d006221e744d778b83c879135c1b74.patch
-  * fix(cve): CVE-2026-19630 (high) - Limit how many compression
-    pointers a message may make us follow   Upstream:
-    https://github.com/isc-
-    projects/bind9/commit/b606d21aafd528d64d87e613d3cc86ceb9ba1dc9
-
- -- deepin-ci-robot <packages@deepin.org>  Thu, 22 Oct 2026 22:31:20 +0800
-
-bind9 (1:9.20.29-1~deb13u1deepin2) unstable; urgency=medium
-
-  * fix(cve): CVE-2026-96888 (high) - Handle qname-minimization failures
-    gracefully when redirecting   Upstream:
-    https://github.com/isc-projects/bind9/commit/1e1d0d42b596de096336244a7612782
-    9d4f1ea36
-  * CVE-2026-80274, CVE-2026-81736 and CVE-2026-19667 are already fixed in
-    the upstream 9.20.29 import, so their Debian patches are not carried.
-
- -- deepin-ci-robot <packages@deepin.org>  Thu, 22 Oct 2026 19:50:00 +0800
-
-bind9 (1:9.20.29-1~deb13u1deepin1) unstable; urgency=medium
+bind9 (1:9.20.30-1~deb13u1deepin1) unstable; urgency=medium
 
   * Disable Build-Dep xindy for sunway.
 
- -- Tianyu Chen <sweetyfish@deepin.org>  Tue, 22 Sep 2026 23:52:39 +0800
+ -- Tianyu Chen <sweetyfish@deepin.org>  Mon, 30 Nov 2026 15:28:49 +0800
+
+bind9 (1:9.20.30-1~deb13u1) trixie-security; urgency=high
+
+  * New upstream version 9.20.30
+   + [CVE-2026-19630]: Prevent exhaustion of CPU while parsing crafted DNS
+     messages.
+   + [CVE-2026-94300]: Prevent concurrent GSS-TSIG traffic from
+     terminating named.
+   + [CVE-2026-96888]: Fix a crash with redirect zones and strict QNAME
+     minimization.
+   + [CVE-2026-97313]: Fix a crash when resuming from a query initiated by
+     RPZ.
+
+ -- Ondřej Surý <ondrej@debian.org>  Tue, 20 Oct 2026 17:22:56 +0200
 
 bind9 (1:9.20.29-1~deb13u1) trixie-security; urgency=high
 
