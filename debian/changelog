@@ -1,3 +1,9 @@
+bind9 (1:9.20.30-1~deb13u1deepin1) unstable; urgency=medium
+
+  * Disable Build-Dep xindy for sunway.
+
+ -- Tianyu Chen <sweetyfish@deepin.org>  Mon, 30 Nov 2026 15:28:49 +0800
+
 bind9 (1:9.20.30-1~deb13u1) trixie-security; urgency=high
 
   * New upstream version 9.20.30
